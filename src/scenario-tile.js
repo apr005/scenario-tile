@@ -370,5 +370,5 @@ if (!window.customCards.some((card) => card.type === "scenario-tile")) {
   });
 }
 
-console.info("%c SCENARIO-TILE %c v0.1.10 ", "color: white; background: #03a9f4; font-weight: 700;", "color: #03a9f4; background: white;");
+console.info("%c SCENARIO-TILE %c v1.0.0 ", "color: white; background: #03a9f4; font-weight: 700;", "color: #03a9f4; background: white;");
 
