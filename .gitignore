@@ -3,4 +3,4 @@ coverage/
 dist/*.map
 *.log
 .DS_Store
-
+.context/
